@@ -45,7 +45,7 @@
     <header class="legal-header">
       <h1>Achieve 隐私政策</h1>
       <p class="legal-meta">
-        最后更新: 2026-11-06 · 生效日期: 2026-11-06<br>
+        最后更新: 2026-12-22 · 生效日期: 2026-12-22<br>
         运营方: VyxWorks · 服务: Achieve (iOS · iPadOS · macOS)
       </p>
     </header>
@@ -74,7 +74,7 @@
       <p>VyxWorks (以下简称“我们”) 尊重 Achieve (以下简称“本服务”) 用户的隐私。本政策说明我们处理的个人信息项目、目的、保存期限以及您可行使的权利。</p>
 
       <div class="legal-callout">
-        <strong>摘要。</strong> 使用 Achieve 需要账户，您可以通过 Apple 或 Google 登录。您的电子邮件地址以及您创建的内容 (待办、日常、计划、回顾等) 会保存在您的设备上，并通过 Supabase 在美国托管的我们的数据库进行同步，以便在您的其他设备上使用。日历日程、通知和设备端 AI 处理仅在您的设备上进行。我们没有广告、分析或跟踪，也绝不出售您的数据。您可以随时在应用中删除账户及所有已同步的数据。
+        <strong>摘要。</strong> 使用 Achieve 需要账户，您可以通过 Apple 或 Google 登录。您的电子邮件地址以及您创建的内容 (待办、日常、计划等) 会保存在您的设备上，并通过 Supabase 在美国托管的我们的数据库进行同步，以便在您的其他设备上使用。日历日程和通知仅在您的设备上处理。我们没有广告、分析或跟踪，也绝不出售您的数据。您可以随时在应用中删除账户及所有已同步的数据。
       </div>
 
       <h2 id="s1">1. 处理的个人信息</h2>
@@ -92,7 +92,7 @@
           </tr>
           <tr>
             <td>1.2 您创建的内容</td>
-            <td>待办 (标题、备注、日期与提醒、优先级、状态、标签、清单项目及编辑变更记录)、日常及其每日记录与清单、日常和 D-Day 的文件夹、D-Day、专注记录 (开始与结束时间、关联的项目、备注)、每日计划 (BIG 3) 项目、每日回顾、已保存的筛选、标签、仪表盘布局与小组件设置 (包括您在小组件中输入的文字)</td>
+            <td>待办 (标题、备注、日期与提醒、优先级、状态、标签、清单项目及编辑变更记录)、日常及其每日记录与清单、日常和 D-Day 的文件夹、D-Day、专注记录 (开始与结束时间、关联的项目、备注)、每日计划 (BIG 3) 项目、在早期版本中撰写的每日回顾、已保存的筛选、标签、仪表盘布局与小组件设置 (包括您在小组件中输入的文字)</td>
             <td>用户直接输入</td>
             <td>设备本地 (本地数据库) 以及 Supabase 托管的我们的数据库 (美国)</td>
           </tr>
@@ -105,9 +105,9 @@
         <li><strong>日历日程</strong> — 在您授权后，Achieve 通过 Apple 的 EventKit 读取和写入设备上的日历。日程绝不会上传到我们的服务器，只会通过您在 iOS、iPadOS 或 macOS 中设置的日历账户同步。</li>
         <li><strong>通知</strong> — 所有提醒和通知都是在设备上安排的本地通知。我们不使用远程推送通知。</li>
         <li><strong>设备上的应用数据</strong> — 应用设置、小组件与实时活动快照，以及诊断日志。</li>
-        <li><strong>设备端 AI</strong> — 标签建议 (以及即将推出的更新中为每日回顾提供的首句建议) 由 Apple 的设备端语言模型生成。文本不会离开您的设备。</li>
       </ul>
       <p>引言小组件会从我们的服务器下载公开的引言目录。该目录不包含任何个人信息。</p>
+      <p>如果您在仪表盘中添加 YouTube 小组件，您的设备会直接从 YouTube (Google LLC) 加载视频缩略图和 YouTube 官方嵌入式播放器。YouTube 会依据 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隐私政策</a>接收您设备的 IP 地址、设备与浏览器信息以及您播放的视频。我们不会收到这些信息；除非您添加该小组件，否则不会发送任何内容。</p>
 
       <h3>1.4 不收集的信息</h3>
       <p>我们 <strong>不会收集</strong> 以下信息:</p>
@@ -161,6 +161,12 @@
             <td>Google LLC</td>
             <td>Google 登录</td>
             <td>使用 Google 账户登录 (电子邮件地址；也可能提供姓名和头像 URL)</td>
+            <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隐私政策</a></td>
+          </tr>
+          <tr>
+            <td>Google LLC (YouTube)</td>
+            <td>YouTube 小组件: 视频缩略图和嵌入式播放器 (仅在您添加该小组件时)</td>
+            <td>您的 IP 地址、设备信息以及您播放的视频，由您的设备直接发送</td>
             <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隐私政策</a></td>
           </tr>
         </tbody>
@@ -249,7 +255,7 @@
         <li><strong>行级安全 (RLS)</strong> — 所有保存您数据的数据表都启用了行级安全，每个账户只能读写自己的数据行。</li>
         <li><strong>传输加密</strong> — 应用与我们服务器之间的所有通信均使用 TLS (HTTPS) 加密。</li>
         <li><strong>钥匙串</strong> — 登录会话令牌保存在设备的钥匙串中。</li>
-        <li><strong>设备端处理</strong> — 日历日程以及设备端 AI 处理的文本不会离开您的设备。</li>
+        <li><strong>设备端处理</strong> — 日历日程不会离开您的设备。</li>
       </ul>
 
       <h2 id="s13">13. 生效日期及修订记录</h2>
@@ -259,6 +265,7 @@
         </thead>
         <tbody>
           <tr><td>1.0</td><td>2026-11-06</td><td>首次发布</td></tr>
+          <tr><td>1.1</td><td>2026-12-22</td><td>删除每日回顾和设备端 AI，新增 YouTube 小组件</td></tr>
         </tbody>
       </table>
       <p>我们会在修订本政策时，至少在生效日前 7 天通过应用内通知或更新本页面进行公告。对用户权利有重大影响的变更将至少提前 30 天公告。</p>
