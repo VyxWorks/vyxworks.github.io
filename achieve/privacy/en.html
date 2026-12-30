@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Achieve Privacy Policy — we keep only what is needed to sign you in and sync your content across your devices. Calendar events never leave your device, and there are no ads, analytics, or tracking.">
+  <meta name="description" content="Achieve Privacy Policy — we keep only what is needed to sign you in and sync your content across your devices. Calendar events never leave your device, and there is no tracking and no third-party advertising.">
   <meta property="og:title" content="Achieve Privacy Policy">
   <meta property="og:description" content="Learn what personal data Achieve processes and your rights.">
   <meta property="og:url" content="https://vyxworks.com/achieve/privacy/en.html">
@@ -45,7 +45,7 @@
     <header class="legal-header">
       <h1>Achieve Privacy Policy</h1>
       <p class="legal-meta">
-        Last updated: 2026-12-28 · Effective: 2026-12-28<br>
+        Last updated: 2026-12-30 · Effective: 2026-12-30<br>
         Operator: VyxWorks · Service: Achieve (iOS · iPadOS · macOS)
       </p>
     </header>
@@ -74,7 +74,7 @@
       <p>VyxWorks (“we”, “us”) respects your privacy. This policy explains what personal data Achieve (“the Service”) processes, how we process it, and the rights you can exercise.</p>
 
       <div class="legal-callout">
-        <strong>Summary.</strong> Achieve requires an account, and you sign in with Apple or Google. Your email address and the content you create — to-dos, routines, plans, and more — are stored on your device and synced through our database, hosted by Supabase in the United States, so they are available on your other devices. Calendar events and notifications stay on your device. If the app crashes, a crash report that is not linked to your account is sent to Google’s Firebase Crashlytics. There are no ads, usage analytics, or tracking, and we never sell your data. You can delete your account and all synced data in the app at any time.
+        <strong>Summary.</strong> Achieve requires an account, and you sign in with Apple or Google. Your email address and the content you create — to-dos, routines, plans, and more — are stored on your device and synced through our database, hosted by Supabase in the United States, so they are available on your other devices. Calendar events and notifications stay on your device. If the app crashes, a crash report that is not linked to your account is sent to Google’s Firebase Crashlytics. To improve the app, we receive records of which features are used through Google Analytics. They are not linked to your account, and you can turn them off in Settings at any time. There are no third-party ads and no tracking, and we never sell your data. You can delete your account and all synced data in the app at any time.
       </div>
 
       <h2 id="s1">1. Personal data we process</h2>
@@ -114,15 +114,27 @@
       <ul>
         <li><strong>When the app crashes</strong> — the time and the place in the code where it crashed, device model, OS and app version, and memory and storage status.</li>
         <li><strong>When the app starts</strong> — a record that the app started, with the device model and the OS and app version. We use this only to calculate how often the app runs without crashing.</li>
+        <li><strong>Usage just before a crash</strong> — if you share usage data (section 1.5), the names and times of the features used right before the crash.</li>
         <li><strong>Random identifiers</strong> — random numbers for the installation and each run of the app, used to tell whether a problem repeats on the same device. They are not the advertising identifier (IDFA).</li>
       </ul>
       <p>We do not include your email address, account ID, or the content you create, and we do not link reports to your account.</p>
 
-      <h3>1.5 Data we do not collect</h3>
+      <h3>1.5 Usage data</h3>
+      <p>To learn which features are used and improve the app, we use Google’s Firebase Analytics (Google Analytics) from version 1.0.1. The following is sent:</p>
+      <ul>
+        <li><strong>Feature use</strong> — the screens you open and the features you use (for example adding or completing a to-do, starting or ending a focus session, completing a routine, adding a widget), when and how often, how long you focus, and whether you use options such as due dates, repeats, or tags.</li>
+        <li><strong>Status</strong> — whether you use the free version, the trial, or Pro, and whether you made a purchase; whether notifications are on; and how many Home Screen widgets you have.</li>
+        <li><strong>Device and region</strong> — device model, OS and app version, language, and an approximate region (country and city) estimated from your IP address. We do not use your device’s location permission.</li>
+        <li><strong>Random identifier</strong> — a number created for each installation of the app. It is not the advertising identifier (IDFA) or a device identifier.</li>
+      </ul>
+      <p>We never include the text of your to-dos, routines, notes, or tags, your searches, your email address, or your account ID, and we do not link usage data to your account.</p>
+      <p>You can turn this off or on at any time in the app under Settings › Data › Share usage data. In the European Economic Area, the United Kingdom, and Switzerland it is off from the start and nothing is sent unless you turn it on. Every feature works the same when it is off.</p>
+
+      <h3>1.6 Data we do not collect</h3>
       <p>We do <strong>not</strong> collect the following:</p>
       <ul>
         <li>Advertising identifiers (IDFA) or any other data for advertising or tracking</li>
-        <li>Usage analytics about which screens or features you use (Achieve includes no usage-analytics SDK)</li>
+        <li>Your precise location through your device’s location permission</li>
       </ul>
 
       <h2 id="s2">2. Purposes of processing</h2>
@@ -130,6 +142,7 @@
         <li><strong>Account and sign-in</strong> — create your account, sign you in with Apple or Google, and identify your account (email address, account ID, sign-in provider).</li>
         <li><strong>Storage and sync</strong> — store the content you create and keep it in sync so the same data is available on all your devices.</li>
         <li><strong>Stability</strong> — use crash reports to find and fix the causes of crashes.</li>
+        <li><strong>Improving the Service</strong> — use usage data to see which features are used and where people get stuck, and improve the app.</li>
       </ol>
       <p>We do not use your personal data for advertising, and we do not sell it.</p>
 
@@ -150,6 +163,9 @@
 
       <h3>3.3 Crash reports</h3>
       <p>Google keeps crash reports and their random identifiers for 90 days before it starts removing them. Reports are not linked to your account, so deleting your account does not change this period.</p>
+
+      <h3>3.4 Usage data</h3>
+      <p>We keep usage data for up to 14 months and then delete it. When you turn off Share usage data, the app stops sending it and erases the random identifier on your device. Data we already received is not linked to your account, so we cannot tell whose it is; it is deleted when the retention period ends.</p>
 
       <h2 id="s4">4. Third parties and processors</h2>
       <p>We do not sell your personal data, and we do not provide it to third parties except where required by law. The following companies process data to operate the Service.</p>
@@ -188,6 +204,12 @@
             <td>Crash information, device model, OS and app version, and random identifiers (section 1.4)</td>
             <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a></td>
           </tr>
+          <tr>
+            <td>Google LLC (Firebase Analytics)</td>
+            <td>Collecting and analyzing usage data</td>
+            <td>Feature use, status, device information, approximate region, and a random identifier (section 1.5)</td>
+            <td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a></td>
+          </tr>
         </tbody>
       </table>
       <p>Signing in with Apple or Google is also governed by that company’s own privacy policy.</p>
@@ -203,7 +225,7 @@
       <p>For other requests — such as access, correction, portability, or objection — contact <a href="mailto:support@vyxworks.com">support@vyxworks.com</a>.</p>
 
       <h2 id="s6">6. Tracking, analytics, and ads</h2>
-      <p>Achieve contains no usage-analytics or advertising SDK. For crash reports we use only Firebase Crashlytics, without Google Analytics (section 1.4). We do not track you across other companies’ apps or websites and do not use the advertising identifier (IDFA), so the app never shows an App Tracking Transparency (ATT) prompt. We do not sell your data or share it for advertising.</p>
+      <p>Achieve contains no advertising SDK. We use Firebase Crashlytics for crash reports (section 1.4) and Firebase Analytics for usage data (section 1.5), with ad personalization turned off. A dashboard card may introduce our other apps, but we do not use your information for this. We do not track you across other companies’ apps or websites and do not use the advertising identifier (IDFA), so the app never shows an App Tracking Transparency (ATT) prompt. We do not sell your data or share it for advertising.</p>
 
       <h2 id="s7">7. Children’s privacy</h2>
       <p>Achieve is not directed to children <strong>under 14</strong>. We do not knowingly collect personal data from children under 14; if we learn we have, we will delete it promptly. Where local law requires a higher minimum age, that age applies.</p>
@@ -226,10 +248,11 @@
         </tbody>
       </table>
       <p>Transfer details for crash reports. Recipient: Google LLC (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a>). Destination: the United States and other countries where Google operates data centers. When and how: when the app starts, and when it is next opened after a crash, over an encrypted connection (TLS). Data and purpose: the information in section 1.4, to improve the app’s stability. Retention: 90 days (section 3.3). How to refuse: nothing more is sent once you delete the app.</p>
+      <p>Transfer details for usage data. Recipient: Google LLC (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy and Security in Firebase</a>). Destination: the United States and other countries where Google operates data centers. When and how: while you use the app, over an encrypted connection (TLS). Data and purpose: the information in section 1.5, to improve the Service. Retention: up to 14 months (section 3.4). How to refuse: turn off Share usage data under Settings › Data; nothing more is sent, and everything else keeps working.</p>
 
       <h2 id="s9">9. EU/EEA users (GDPR)</h2>
       <ul>
-        <li><strong>Legal basis</strong> — performance of a contract (Article 6(1)(b)): we need your account and synced content to provide the Service you signed up for. For crash reports, our legitimate interest in keeping the app stable (Article 6(1)(f)).</li>
+        <li><strong>Legal basis</strong> — performance of a contract (Article 6(1)(b)): we need your account and synced content to provide the Service you signed up for. For crash reports, our legitimate interest in keeping the app stable (Article 6(1)(f)). For usage data, your consent (Article 6(1)(a)), which you can withdraw in Settings at any time.</li>
         <li><strong>Rights</strong> — access, rectification, erasure, restriction, portability, and objection.</li>
         <li><strong>How to exercise them</strong> — directly in the app (edit or delete content, export CSV, delete your account) or by email.</li>
         <li><strong>Transfers</strong> — see section 8.</li>
@@ -239,7 +262,7 @@
 
       <h2 id="s10">10. California residents (CCPA/CPRA)</h2>
       <ul>
-        <li>Categories of personal information we collect: identifiers (email address, account ID, random installation identifiers), the content you create, and device information in crash reports (see section 1).</li>
+        <li>Categories of personal information we collect: identifiers (email address, account ID, random installation identifiers), the content you create, device information in crash reports, app usage and purchase status, and approximate region (see section 1).</li>
         <li>We do <strong>not sell or share</strong> personal information.</li>
         <li>To access, delete, or correct your data, use the app or email <a href="mailto:support@vyxworks.com">support@vyxworks.com</a>.</li>
         <li>You will not receive discriminatory treatment for exercising these rights.</li>
@@ -259,7 +282,7 @@
       <h3>11.4 Destruction, automatic collection, and safeguards</h3>
       <ul>
         <li>Destruction procedure and method — see section 3.</li>
-        <li>Automatic collection tools — crash reports are sent automatically (section 1.4). We use no analytics or advertising tools that collect how you use the app (see section 6).</li>
+        <li>Automatic collection tools — crash reports (section 1.4) and usage data (section 1.5) are sent automatically. You can turn usage data off under Settings › Data › Share usage data.</li>
         <li>Safeguards — see section 12.</li>
       </ul>
       <h3>11.5 Redress bodies</h3>
@@ -287,6 +310,7 @@
           <tr><td>1.0</td><td>2026-11-06</td><td>Initial release</td></tr>
           <tr><td>1.1</td><td>2026-12-22</td><td>Removed daily reflections and on-device AI; added the YouTube widget</td></tr>
           <tr><td>1.2</td><td>2026-12-28</td><td>Added crash reports (Firebase Crashlytics)</td></tr>
+          <tr><td>1.3</td><td>2026-12-30</td><td>Added usage data (Firebase Analytics) and how to turn it off</td></tr>
         </tbody>
       </table>
       <p>We will announce changes at least 7 days in advance via in-app notice or by updating this page. Changes that materially affect user rights will be announced at least 30 days in advance.</p>
