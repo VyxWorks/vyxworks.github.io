@@ -9,7 +9,7 @@
   <meta property="og:url" content="https://vyxworks.com/achieve/">
   <meta property="og:site_name" content="VyxWorks">
   <link rel="canonical" href="https://vyxworks.com/achieve/">
-  <link rel="icon" href="/assets/img/achieve-appicon.jpg" type="image/jpeg">
+  <link rel="icon" href="/assets/img/achieve-appicon.png" type="image/png">
   <title>Achieve — To-Do List &amp; Planner | VyxWorks</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,6 +27,8 @@
       --color-accent: oklch(51.5% 0.193 262.5);
       --color-focus: oklch(44.0% 0.193 262.5);
     }
+    /* The store artwork already has its rounded glass edge, so no frame around it. */
+    .phero__icon { border: 0; border-radius: 0; }
     @media (prefers-color-scheme: dark) {
       :root {
         --color-accent: oklch(77.9% 0.112 260);
@@ -57,7 +59,7 @@
           <span class="dot" aria-hidden="true"></span>
           <span>ON THE APP STORE</span>
         </p>
-        <img class="phero__icon" src="/assets/img/achieve-appicon.jpg" alt="Achieve app icon" width="64" height="64">
+        <img class="phero__icon" src="/assets/img/achieve-appicon.png" alt="Achieve app icon" width="64" height="64">
         <h1 class="phero__h1">Write it down, pick one, <span class="phero__h1-soft">and start focusing.</span></h1>
         <p class="phero__sub">
           Achieve is a to-do list with a focus timer. Plan your tasks, then
