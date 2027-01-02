@@ -113,7 +113,8 @@ img, svg { display: block; max-width: 100%; }
   white-space: nowrap;
 }
 
-.nav__brand svg { width: 20px; height: 20px; }
+/* max-width: none — the global 100% lets the mark collapse to 0 on phones. */
+.nav__brand svg { flex: none; width: 20px; height: 20px; max-width: none; }
 /* The V is punched out of the mark with the page colour, so it survives both schemes. */
 .nav__brand svg rect { fill: var(--color-ink-0); }
 .nav__brand svg path { stroke: var(--color-paper-0); }

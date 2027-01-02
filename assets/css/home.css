@@ -262,8 +262,9 @@
 /* ───────── products ───────── */
 .products { padding: var(--space-3xl) 0 var(--space-2xl); }
 
-/* 12 columns, deliberately uneven: the two shipped apps carry the weight,
-   the unreleased one takes a quiet full-width rail. No repeat(3, 1fr). */
+/* 12 columns, deliberately uneven: the newest app leads at full width, the
+   other shipped two sit 6-6, the unreleased one takes a quiet full-width rail.
+   No repeat(3, 1fr). */
 .products__grid {
   margin-top: var(--space-2xl);
   display: grid;
@@ -280,6 +281,8 @@
   padding: var(--space-xl);
   transition: border-color var(--dur-mid) var(--ease-out), background var(--dur-mid) var(--ease-out);
 }
+
+.product--lead { grid-column: span 12; }
 
 .product:hover {
   border-color: color-mix(in oklch, var(--color-accent) 45%, transparent);

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Achieve — a to-do list with a focus timer. Write down your tasks, pick one, and start focusing. Free on iPhone.">
+  <meta property="og:title" content="Achieve — To-Do List &amp; Planner">
+  <meta property="og:description" content="Write down your tasks, pick one, and start the focus timer. Free on iPhone.">
+  <meta property="og:url" content="https://vyxworks.com/achieve/">
+  <meta property="og:site_name" content="VyxWorks">
+  <link rel="canonical" href="https://vyxworks.com/achieve/">
+  <link rel="icon" href="/assets/img/achieve-appicon.jpg" type="image/jpeg">
+  <title>Achieve — To-Do List &amp; Planner | VyxWorks</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/assets/css/studio-tokens.css">
+  <link rel="stylesheet" href="/assets/css/shell.css">
+  <link rel="stylesheet" href="/assets/css/product.css">
+  <style>
+    /* Achieve accent only — everything structural comes from the shared shell.
+       This is the app's own blue (#245DD4, dark #8DB8FF); it already clears AA
+       on paper (5.59:1, dark 9.64:1), so it needs no darker text variant. */
+    :root {
+      --color-accent: oklch(51.5% 0.193 262.5);
+      --color-focus: oklch(44.0% 0.193 262.5);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --color-accent: oklch(77.9% 0.112 260);
+        --color-focus: oklch(84.0% 0.090 260);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav" aria-label="Primary">
+    <a href="https://vyxworks.com/" class="nav__brand">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6"/><path d="M9 9 L16 23 L23 9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+      <span class="nav__brand-text">VyxWorks</span>
+    </a>
+    <div class="nav__links">
+      <a class="nav__link" href="https://vyxworks.com/">Home</a>
+      <a class="nav__link" href="/achieve/">Achieve</a>
+      <a class="nav__link" href="mailto:support@vyxworks.com">Contact</a>
+    </div>
+  </nav>
+
+  <main id="top">
+
+    <section class="phero">
+      <div class="container">
+        <p class="phero__status">
+          <span class="dot" aria-hidden="true"></span>
+          <span>ON THE APP STORE</span>
+        </p>
+        <img class="phero__icon" src="/assets/img/achieve-appicon.jpg" alt="Achieve app icon" width="64" height="64">
+        <h1 class="phero__h1">Write it down, pick one, <span class="phero__h1-soft">and start focusing.</span></h1>
+        <p class="phero__sub">
+          Achieve is a to-do list with a focus timer. Plan your tasks, then
+          start the timer right from the one you picked.
+        </p>
+        <div class="phero__actions">
+          <a class="store-badge" href="https://apps.apple.com/app/id6830415876" aria-label="Download Achieve on the App Store">
+            <picture>
+              <source srcset="/assets/img/app-store-badge-white-en.svg" media="(prefers-color-scheme: dark)">
+              <img src="/assets/img/app-store-badge-black-en.svg" alt="Download on the App Store" width="144" height="48">
+            </picture>
+          </a>
+        </div>
+        <p class="phero__fineprint">
+          <span>iPhone · iOS 26.1+</span>
+          <span>free on iPhone</span>
+          <span>no subscriptions</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="container" aria-label="Features">
+      <div class="feature-shot">
+        <div>
+          <h3>Type it the way you’d say it</h3>
+          <p>Type “Report every Monday 9am” and Achieve fills in the date, time, and repeat. Add reminders, tags, checklists, and notes, or import the tasks you already keep in Apple Reminders.</p>
+        </div>
+        <img src="/assets/img/achieve-todo.jpg" alt="Achieve task list with tags, due dates, and checklists" width="260" height="566">
+      </div>
+      <div class="feature-shot">
+        <div>
+          <h3>Then focus on just one</h3>
+          <p>Set a countdown on the dial or run a stopwatch. Start from a task and your focus time is saved to it. The timer stays on your Lock Screen, and in the Dynamic Island on supported iPhones.</p>
+        </div>
+        <img src="/assets/img/achieve-focus.jpg" alt="Achieve focus timer counting down for one task" width="260" height="566">
+      </div>
+
+      <div class="feature-list">
+        <div class="feature-row">
+          <span class="feature-row__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6.5v6.5H4zM13.5 4H20v6.5h-6.5zM4 13.5h6.5V20H4zM13.5 13.5H20V20h-6.5z"/></svg></span>
+          <h3>Sort what piles up</h3>
+          <p>Swipe through unsorted tasks to sort them, then see them by importance and urgency in the Matrix.</p>
+        </div>
+        <div class="feature-row">
+          <span class="feature-row__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg></span>
+          <h3>One timeline</h3>
+          <p>See your events, tasks, and routines together. Achieve does not send your events to its servers.</p>
+        </div>
+        <div class="feature-row">
+          <span class="feature-row__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12a8.5 8.5 0 0 1-14.4 6.1"/><path d="M3.5 12a8.5 8.5 0 0 1 14.4-6.1"/><path d="M17.5 2.5v3.6h-3.6"/><path d="M6.5 21.5v-3.6h3.6"/></svg></span>
+          <h3>Routines</h3>
+          <p>Every day, on set weekdays, or a few times a week. Check them off, or count cups, pages, and minutes.</p>
+        </div>
+        <div class="feature-row">
+          <span class="feature-row__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V11M9.3 20V4M14.7 20v-6M20 20V8"/></svg></span>
+          <h3>Your dashboard</h3>
+          <p>Choose what you want to see: your Big 3 for today, focus time, routines, and countdowns to important dates.</p>
+        </div>
+      </div>
+
+      <p class="pricing-note">
+        Achieve is <strong>free on iPhone</strong>. <strong>Achieve Pro</strong> is a one-time purchase that adds iPad, plus Home Screen and Lock Screen widgets — try it free for 14 days. <strong>No subscriptions.</strong> You need to sign in with Apple or Google, which keeps your tasks in sync. No third-party ads and no tracking.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__statement">
+        A to-do list that helps you <em>start</em>.
+      </p>
+
+      <nav class="footer__links" aria-label="Legal and support">
+        <a href="/achieve/privacy/">Privacy Policy</a>
+        <a href="/achieve/terms/">Terms of Service</a>
+        <a href="/achieve/support/">Support</a>
+        <a href="mailto:support@vyxworks.com">Contact</a>
+      </nav>
+
+      <dl class="footer__legal-grid">
+        <div>
+          <dt>Business Registration No.</dt>
+          <dd>422-57-01052</dd>
+        </div>
+        <div>
+          <dt>Email</dt>
+          <dd><a href="mailto:support@vyxworks.com">support@vyxworks.com</a></dd>
+        </div>
+        <div>
+          <dt>Business Address</dt>
+          <dd>14 Gwanggyojungang-ro 296beon-gil, Suji-gu, Yongin-si, Gyeonggi-do, Republic of Korea</dd>
+        </div>
+      </dl>
+
+      <div class="footer__bottom">
+        <span class="wordmark">VyxWorks</span>
+        <span>© 2026 VyxWorks. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

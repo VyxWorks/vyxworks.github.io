@@ -107,6 +107,6 @@ grep -rl "support@carpin.app" carpin/ | xargs sed -i "" "s/support@carpin.app/NE
 
 - JavaScript 없이도 전 콘텐츠 열람 가능. 언어 감지는 편의 기능이며, `/privacy/index.html`은 `<meta refresh>`로 한국어로 폴백.
 - 외부 CDN·폰트·분석 스크립트 없음. 법적 문서가 사용자를 추적하면 자기모순.
-- 파비콘/로고 외 이미지 없음 (오프라인 배포 가능).
+- 법적 문서엔 파비콘/로고 외 이미지 없음. 제품 랜딩은 앱 아이콘 · 실제 앱 화면(`assets/img/<product>-*.jpg`)까지 쓴다.
 
 © 2026 vyxworks.

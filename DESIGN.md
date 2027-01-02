@@ -8,7 +8,7 @@ description: >
   (A) 셸 시스템 — 법적 고지 16개 페이지. 절제된 뉴트럴, 흰 캔버스(#FFFFFF)
   위 near-black 잉크, 시스템 폰트 한 벌, 장식 없는 1px 헤어라인.
   그림자 없이 테두리와 여백으로 위계를 만든다.
-  (B) 스튜디오 시스템 — 홈과 제품 랜딩 3장(`/`, `/carpin/`, `/opaline/`).
+  (B) 스튜디오 시스템 — 홈과 제품 랜딩(`/`, `/carpin/`, `/opaline/`, `/achieve/`).
   2026-09-20 에 Hallmark studied-DNA 로 갈라져 나왔고, 같은 날 제품 랜딩까지
   확장됐다. Geist 웹폰트, 쿨 틴트 페이퍼, 그라디언트 배경, 떠 있는 내비.
   구조는 전 페이지 공용이고 **액센트만 제품이 정한다.**
@@ -71,7 +71,7 @@ radius:
 #     정본: assets/css/studio-tokens.css. 이 블록은 그 해설이다.
 # ─────────────────────────────────────────────────────────────
 studio-system:
-  applies-to: [/index.html, /carpin/index.html, /opaline/index.html]
+  applies-to: [/index.html, /carpin/index.html, /opaline/index.html, /achieve/index.html]
   source: "Hallmark studied-DNA · https://www.usehallmark.com/examples/tally/"
   stamp: "macrostructure: Marquee Hero · genre: modern-minimal · nav: N5 Floating pill · footer: Ft5 Statement"
   loads:
@@ -98,6 +98,10 @@ studio-system:
       { light: "18.0% .030 258", dark: "96.0% .008 258" }
       # 모노크롬 = 앱 아이콘 톤. 액센트가 잉크와 같으므로 링크와 강조는
       # 반드시 밑줄을 함께 쓴다 — 접근성 요구사항이지 스타일 선택이 아니다.
+    accent-achieve:
+      { light: "51.5% .193 262.5", dark: "77.9% .112 260" }
+      # 앱의 악센트 그대로(#245DD4 / #8DB8FF). 페이퍼 위 5.59:1 · 다크 9.64:1 이라
+      # CarPin 처럼 글자용 색을 따로 만들지 않는다.
     companion: { light: "62.0% .150 145", dark: "76.0% .160 145" } # 출시 상태 표시 전용. 장식 금지.
     focus:  { light: "46.0% .220 268", dark: "80.0% .150 268" }
 
@@ -132,7 +136,7 @@ VyxWorks 사이트는 **제품 카탈로그**지 브랜드 쇼케이스가 아�
 | 표면 | 경로 | 시스템 | 컨테이너 | 폰트 | 액센트 | 다크 |
 |---|---|---|---|---|---|---|
 | 스튜디오 홈 | `/index.html` | **(B)** | 1120px | Geist | 인디고 | ✅ |
-| 제품 랜딩 | `/carpin/`, `/opaline/` | **(B)** | 920px | Geist | 제품별 | ✅ |
+| 제품 랜딩 | `/carpin/`, `/opaline/`, `/achieve/` | **(B)** | 920px | Geist | 제품별 | ✅ |
 | 법적 고지 | `/*/privacy/`, `/*/terms/` | (A) 셸 | 720px | 시스템 | 제품별 | ✅ |
 
 (A) 공용 셸은 `_partials/header.html` · `_partials/footer.html` + `assets/css/base.css`.
@@ -268,8 +272,9 @@ hover 시 테두리를 액센트 쪽으로 45% 섞고(`color-mix`) 2px 부양.
 |---|---|---|
 | `opaline/` | 6개 | 12컬럼 위 비대칭 스팬 — `7-5 / 5-7 / 6-6` |
 | `carpin/` | 3개 | 카드 없이 헤어라인으로 나눈 리스트 (max-width 560px) |
+| `achieve/` | 2 + 4개 | 앞의 둘(할 일 · 집중)은 실제 앱 화면과 좌우 교차, 나머지는 헤어라인 리스트 |
 
-두 페이지가 같은 리듬을 반복하지 않는 것 자체가 요구사항이다.
+페이지끼리 같은 리듬을 반복하지 않는 것 자체가 요구사항이다.
 항목이 3~4개로 적으면 카드를 버리고 타이포 리듬으로 가는 쪽이 대체로 낫다.
 
 ### 아이콘
@@ -452,7 +457,7 @@ hover 시 테두리를 액센트 쪽으로 45% 섞고(`color-mix`) 2px 부양.
 3. **액센트를 정하기 전에 대비를 계산한다.** 브랜드색이 페이퍼 위에서 4.5:1 에
    못 미치면 CarPin 방식을 쓴다 — 같은 색상각을 어둡게 내려 텍스트용
    `--color-accent` 로 쓰고, 원래 브랜드색은 `--color-brand` 로 도트에만 남긴다.
-4. 기능 리듬을 **두 기존 페이지와 다르게** 고른다. 같은 리듬의 반복이 곧 템플릿이다.
+4. 기능 리듬을 **기존 페이지들과 다르게** 고른다. 같은 리듬의 반복이 곧 템플릿이다.
 5. 라이트·다크 둘 다 렌더해서 확인한다.
 
 아래 절차는 (A) 셸 시스템(법적 고지) 전용이다:
@@ -463,7 +468,7 @@ hover 시 테두리를 액센트 쪽으로 45% 섞고(`color-mix`) 2px 부양.
 5. 이 문서의 Do's and Don'ts 로 셀프 점검한 뒤 커밋한다.
 
 에이전트에게: 이 사이트의 UI 를 만들거나 고칠 때 이 문서를 먼저 읽는다.
-**어느 시스템인지부터 정한다** — `/`, `/carpin/`, `/opaline/` 이면 (B),
+**어느 시스템인지부터 정한다** — `/`, `/carpin/`, `/opaline/`, `/achieve/` 이면 (B),
 법적 고지면 (A) 다.
 토큰 값은 (A) 는 `assets/css/base.css`, (B) 는 `assets/css/studio-tokens.css`
 가 정답이다 (문서보다 CSS 가 정답).

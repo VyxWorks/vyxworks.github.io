@@ -1,6 +1,6 @@
 # vyxworks.github.io
 
-VyxWorks 스튜디오 사이트 + 제품 랜딩(Opaline · CarPin) + 법적 고지.
+VyxWorks 스튜디오 사이트 + 제품 랜딩(Opaline · CarPin · Achieve) + 법적 고지.
 빌드 도구 없는 정적 HTML/CSS, GitHub Pages 배포.
 
 ## UI 작업 전 반드시
@@ -14,6 +14,6 @@ VyxWorks 스튜디오 사이트 + 제품 랜딩(Opaline · CarPin) + 법적 고�
 ## 구조
 
 - `index.html` — 스튜디오 홈 (⚠️ base.css 미로드, 전부 인라인 하드코딩)
-- `opaline/`, `carpin/` — 제품 랜딩 + privacy/terms 다국어(ko·en·ja·zh-Hans)
+- `opaline/`, `carpin/`, `achieve/` — 제품 랜딩 + privacy/terms 다국어(ko·en·ja·zh-Hans)
 - `_partials/` — 공용 내비·푸터 마크업
 - `assets/css/base.css` — 공용 토큰 + 셸. `opaline.css` 가 액센트만 override
